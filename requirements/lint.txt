@@ -5,33 +5,35 @@
 #
 #    requirements upgrade
 #
-black==25.12.0
+black==26.10.1
     # via -r requirements/lint.in
-click==8.3.1
+click==8.5.1
     # via black
-colorama==0.4.6
-    # via click
-flake8==7.3.0
+flake8==7.4.1
     # via -r requirements/lint.in
-flake8-async==25.7.1
+flake8-async==26.8.1
     # via -r requirements/lint.in
-libcst==1.8.6
+libcst==1.9.0
     # via flake8-async
 mccabe==0.7.0
     # via flake8
-mypy-extensions==1.1.0
+mypy-extensions==1.2.0
     # via black
-packaging==25.0
+packaging==26.4
     # via black
-pathspec==1.0.3
+pathspec==1.1.1
     # via black
-platformdirs==4.5.1
+platformdirs==4.12.4
     # via black
-pycodestyle==2.14.0
+pycodestyle==2.15.0
     # via flake8
-pyflakes==3.4.0
+pyflakes==4.0.3
     # via flake8
-pytokens==0.3.0
+pytokens==0.4.1
     # via black
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via libcst
+tomli==2.5.0
+    # via black
+typing-extensions==4.16.0
+    # via black
