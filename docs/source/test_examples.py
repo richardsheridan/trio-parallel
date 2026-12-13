@@ -7,7 +7,7 @@ import sys
 
 import pytest
 
-scripts = pathlib.Path(__file__).with_name("examples").resolve().glob("*.py")
+scripts = list(pathlib.Path(__file__).with_name("examples").resolve().glob("*.py"))
 
 
 @pytest.mark.parametrize("script", scripts, ids=lambda x: x.name)
